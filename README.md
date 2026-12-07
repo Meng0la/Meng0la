@@ -1,112 +1,36 @@
-<div align="center">
+# Gabriel Mengue
 
-<img src="./assets/hero.svg" alt="Gabriel Mengue — Cybersecurity, Software Engineering e Industrial Automation" width="100%" />
+**Sistemas industriais · Automação de processos · Redes e cibersegurança**
 
-**Cybersecurity · Secure Software · Automation · Industrial Systems**
+Trabalho com planejamento e controle de manutenção (PCM) e desenvolvo sistemas para resolver problemas da operação. Gosto de pegar um processo que depende de planilhas e conferências manuais e transformá-lo em algo que a equipe consiga usar, consultar e manter.
 
-[**PROJECTS**](https://github.com/Meng0la?tab=repositories) · [**3D PORTFOLIO**](https://meng0la.github.io/portfolio/) · [**LINKEDIN**](https://www.linkedin.com/in/gabriel-mengue-barros-b23447268/)
+[Portfólio técnico](https://meng0la.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/gabriel-mengue-barros-b23447268/) · [Repositórios públicos](https://github.com/Meng0la?tab=repositories)
 
-</div>
+## 01 / Projetos para conhecer primeiro
 
----
+| Projeto | O problema que resolve |
+| --- | --- |
+| **SIG Industrial** · em uso · código privado | Reúne ordens de serviço, programação semanal, manutenção preventiva e indicadores. Desenvolvi o sistema com PostgreSQL e Supabase, com controle de acesso por perfil. |
+| **[Conferidor de MP](https://github.com/Meng0la/conferidor-mp)** · código e demo | Compara medidas de matéria-prima entre o Excel e um portal web, sem alterar o portal. Escreve as divergências em uma cópia da planilha para revisão. JavaScript, Bun e ExcelJS. |
+| **ObservaBR** · MVP | Organiza despesas, proposições e votações da Câmara dos Deputados e indica a fonte oficial dos registros. TypeScript, Fastify e PostgreSQL. |
+| **[AeroCheck](https://github.com/Meng0la/cnc-checklist-system)** · amostra pública | Digitaliza checklists de limpeza e vistoria de CNCs por turno e mantém um histórico de conformidade. PHP e MySQL. |
+| **[Buscador de Mapas](https://github.com/Meng0la/Buscador-de-Mapas)** · código público | Coleta dados do OpenStreetMap e padroniza endereços com Python. |
 
-### `01 / WHOAMI`
+Se for abrir só um repositório, comece pelo **Conferidor de MP**: a demo usa dados fictícios e dá para ver onde a automação resolve a conferência e onde ainda é necessária uma decisão humana.
 
-```text
-gabriel@meng0la:~$ whoami
-Student of Cybersecurity. Builder of tools, systems and automations.
+## 02 / Redes e cibersegurança
 
-gabriel@meng0la:~$ cat mindset.txt
-"Eu não posso saber, porém eu fuço até descobrir."
-```
+Curso Tecnologia em Segurança Cibernética no Senac. No meu laboratório de monitoramento, uso **Wazuh** para centralizar eventos, **Suricata** para analisar alertas de rede e **Pi-hole** para filtragem DNS. Em aplicações web, uso permissões por perfil e políticas de acesso no banco, como RLS no PostgreSQL.
 
-Sou estudante de **Segurança Cibernética** e construo software para resolver problemas reais. Minha experiência conecta **operações industriais, manutenção, aplicações web, automação e pesquisa de segurança**.
+## 03 / Como trabalho
 
-Gosto de investigar o que acontece por baixo da interface: protocolos, autenticação, bancos de dados, logs, regras de negócio e falhas. Construo ferramentas, testo hipóteses em laboratórios autorizados e documento o que aprendo.
-
-*I study how systems fail so I can build more resilient systems.*
+- **Automação e dados:** Python, JavaScript/TypeScript, SQL e integração via APIs.
+- **Sistemas:** PostgreSQL, Supabase, Node.js e GitHub Actions.
+- **No portfólio:** casos com arquitetura, decisões técnicas e demonstrações, além de laboratórios interativos de Python e SQL.
 
 <details>
-<summary><b>EN / About me</b></summary>
+<summary>English summary</summary>
 
-I'm a cybersecurity student and software builder working across secure applications, automation and industrial operations. I enjoy understanding systems from the inside out: networks, backend architecture, databases, observability and security boundaries. My projects range from authorized security research to tools solving operational problems.
+I work in industrial maintenance planning and build software to improve day-to-day operations. My projects cover maintenance management, spreadsheet-to-web automation and public data pipelines. I study cybersecurity and practice network monitoring in a home lab.
 
 </details>
-
----
-
-### `02 / SELECTED BUILDS`
-
-> Projetos reais. Problemas reais. Código, arquitetura, testes e aprendizado contínuo.
-
-| Projeto | O que desenvolvi / explorei | Stack |
-| :--- | :--- | :--- |
-| **[CyberLab Dashboard](https://github.com/Meng0la/cyberlab-portfolio)** | Plataforma de treinamento e documentação de laboratórios de segurança, com mapeamento MITRE ATT&CK. | React · FastAPI · Supabase |
-| **[ReconSpider](https://github.com/Meng0la/ReconSpider)** | Reconhecimento e mapeamento de superfícies de ataque para testes autorizados. | Python |
-| **[ShieldCall](https://github.com/Meng0la/ShieldCall)** | Aplicativo Android para triagem e filtragem local de chamadas. | Kotlin · Jetpack Compose · Room |
-| **[AeroCheck](https://github.com/Meng0la/cnc-checklist-system)** | Checklists CNC, histórico de conformidade, alertas e auditoria. | PHP · MySQL · Tailwind |
-| **[Conferidor de MP](https://github.com/Meng0la/conferidor-mp)** | Conferência automatizada de materiais entre Excel e um portal web. | JavaScript · Bun · ExcelJS |
-| **[Portfolio 3D](https://github.com/Meng0la/portfolio)** | Portfólio bilíngue com WebGL, cena tridimensional e interface responsiva. | React · Three.js · Framer Motion |
-| **[GrimSweep](https://github.com/Meng0la/GrimSweep)** | Estudo experimental sobre artefatos Windows e sanitização em laboratório isolado. | Python · Windows |
-
-#### Internal / private builds
-
-**SIG Industrial** — gestão integrada de manutenção, qualidade, RH e TI, com autorização por papéis, dashboards e automações.
-
-**empty / with / nothing** — jogo narrativo 2D em pixel art, construído com Godot 4 e GDScript.
-
-Projetos privados são descritos apenas em alto nível. Código, credenciais e dados internos não são publicados.
-
----
-
-### `03 / TECH STACK`
-
-| Área | Tecnologias e práticas |
-| :--- | :--- |
-| **Languages** | Python · JavaScript · TypeScript · PHP · Kotlin · SQL · Bash |
-| **Frontend** | React · Next.js · HTML/CSS · Tailwind · Three.js |
-| **Backend & data** | FastAPI · Node.js · PostgreSQL · MySQL · Supabase |
-| **Infrastructure** | Linux · Docker · Git · GitHub · Cloudflare |
-| **Security** | AppSec · OSINT · Threat Modeling · Network Analysis · Authorized Pentesting |
-| **Creative** | Godot · GDScript · Pixel Art Pipelines |
-
----
-
-### `04 / ENGINEERING MINDSET`
-
-<div align="center">
-<img src="./assets/workflow.svg" alt="Fluxo de engenharia: observar, modelar, construir, testar e melhorar" width="100%" />
-</div>
-
-```text
-[01] OBSERVE  -> Understand the real problem
-[02] MODEL    -> Map dependencies and risks
-[03] BUILD    -> Ship the smallest useful solution
-[04] TEST     -> Validate behavior and failure modes
-[05] IMPROVE  -> Measure, document and iterate
-```
-
-> Não me interessa apenas fazer funcionar. Quero entender **por que funciona**, **onde pode falhar** e **como manter seguro**.
-
-Segurança ofensiva, para mim, é uma forma de compreender e melhorar a defesa. Testes são feitos apenas em ambientes próprios ou com autorização explícita.
-
----
-
-### `05 / ACTIVITY & REPOSITORIES`
-
-Sem gráficos externos que possam desaparecer: veja a atividade diretamente na fonte.
-
-- **[Contribution graph / GitHub activity](https://github.com/Meng0la?tab=overview&from=2026-01-01&to=2026-12-31)**
-- **[Public repositories](https://github.com/Meng0la?tab=repositories)**
-- **[Security projects](https://github.com/Meng0la/cyberlab-portfolio)**
-- **[Interactive portfolio source](https://meng0la.github.io/portfolio/)**
-
----
-
-<div align="center">
-
-**Security is not fear. It is comprehension.**
-
-**[GitHub](https://github.com/Meng0la)** · **[LinkedIn](https://www.linkedin.com/in/gabriel-mengue-barros-b23447268/)**
-
-</div>
