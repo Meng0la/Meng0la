@@ -37,7 +37,7 @@ Estudo Segurança Cibernética no Senac. No laboratório, uso **Wazuh** para cen
 ## Visitas
 
 <!-- GITHUB-TRAFFIC:START -->
-**1 visualização · 1 visitante único** no repositório de perfil nos últimos 14 dias. Medição de 08/12/2026, via GitHub Insights.
+**3 visualizações · 1 visitante único** no repositório de perfil nos últimos 14 dias. Medição de 11/12/2026, via GitHub Insights.
 <!-- GITHUB-TRAFFIC:END -->
 
 O GitHub mede o tráfego do repositório de perfil, não o total histórico de acessos à página pessoal. Passou por aqui? [Deixe um oi no livro de visitas.](https://github.com/Meng0la/Meng0la/issues/4)
